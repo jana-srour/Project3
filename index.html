@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NEXORA — discover laptops, smartphones, gaming gear and smart accessories."
+    />
+    <title>NEXORA | Electronics, Elevated</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      THE NEXT GENERATION IS HERE <span>✦</span> FREE DELIVERY ON ORDERS OVER
+      $150
+    </div>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">N</span
+          ><span
+            >NEXORA<span class="brand-dot">.</span
+            ><small>TECH FOR TOMORROW</small></span
+          ></a
+        >
+        <button
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a><a href="#products">Products</a
+          ><a href="#deals">Deals</a><a href="#about">About</a
+          ><a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            ☾
+          </button>
+          <button class="login-trigger" id="loginOpen">Log in</button>
+          <span class="user-label hidden" id="userLabel"></span>
+          <button class="login-trigger hidden" id="logoutBtn">Log out</button>
+          <button class="cart-trigger" id="cartOpen" aria-label="Open cart">
+            Bag <span id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"><i></i> YOUR WORLD, UPGRADED</span>
+            <h1>Technology that<br />moves <em>you forward.</em></h1>
+            <p>
+              Discover thoughtfully selected tech, powerful performance and
+              everyday innovation — all in one place.
+            </p>
+            <div class="hero-buttons">
+              <a class="btn btn-primary" href="#products"
+                >Explore products <span>↗</span></a
+              ><a class="btn btn-outline" href="#deals">View today's deals</a>
+            </div>
+            <div class="hero-proof">
+              <div class="avatar-stack"><b>J</b><b>M</b><b>A</b><b>+</b></div>
+              <span><strong>5,000+</strong> happy tech lovers</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-product">
+              <div class="hero-product-top">
+                <span>FEATURED DROP</span
+                ><span class="live-dot">● IN STOCK</span>
+              </div>
+              <div class="hero-device">🎧</div>
+              <div class="hero-product-bottom">
+                <div>
+                  <small>THE SOUND COLLECTION</small>
+                  <h3>Studio Pro Max</h3>
+                  <p>Immersive sound. Zero distractions.</p>
+                </div>
+                <strong>$249</strong>
+              </div>
+            </div>
+            <div class="float-chip chip-top">✦ Premium audio</div>
+            <div class="float-chip chip-bottom">↗ 30% OFF SELECTED</div>
+          </div>
+        </div>
+        <div class="hero-foot container">
+          <span>01 / 04 — THE FUTURE, IN YOUR HANDS</span
+          ><span>SCROLL TO EXPLORE ↓</span>
+        </div>
+      </section>
+
+      <section class="services section-pad">
+        <div class="container service-grid">
+          <article class="service-item">
+            <span class="service-icon">↗</span>
+            <div>
+              <h3>Fast delivery</h3>
+              <p>At your door, right on time.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-icon">◇</span>
+            <div>
+              <h3>Official warranty</h3>
+              <p>Shop with total confidence.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-icon">⌑</span>
+            <div>
+              <h3>Secure checkout</h3>
+              <p>Your details stay protected.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-icon">☏</span>
+            <div>
+              <h3>Here to help</h3>
+              <p>Real support when you need it.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-pad products-section" id="products">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">THE COLLECTION</span>
+              <h2>Find your next <em>favorite.</em></h2>
+              <p>Good tech. Great design. No compromises.</p>
+            </div>
+            <span class="section-index">01 — PRODUCTS</span>
+          </div>
+          <div class="shop-toolbar">
+            <div class="category-list" id="categoryList">
+              <button class="category-btn active" data-category="all">
+                All products</button
+              ><button class="category-btn" data-category="laptops">
+                Laptops</button
+              ><button class="category-btn" data-category="phones">
+                Phones</button
+              ><button class="category-btn" data-category="accessories">
+                Accessories</button
+              ><button class="category-btn" data-category="gaming">
+                Gaming
+              </button>
+            </div>
+            <div class="shop-controls">
+              <label class="search-box"
+                ><span>⌕</span
+                ><input
+                  id="searchInput"
+                  type="search"
+                  placeholder="Search products..."
+                  aria-label="Search products" /></label
+              ><select id="sortSelect" aria-label="Sort products">
+                <option value="default">Default sort</option>
+                <option value="low">Price: low to high</option>
+                <option value="high">Price: high to low</option>
+                <option value="name">Name: A–Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+          <p class="empty-state hidden" id="emptyState">
+            No products found. Try another search.
+          </p>
+        </div>
+      </section>
+
+      <section class="deal-section section-pad" id="deals">
+        <div class="container deal-panel">
+          <div class="deal-copy">
+            <span class="eyebrow">LIMITED-TIME DROP</span>
+            <h2>A little more tech.<br /><em>A lot less spend.</em></h2>
+            <p>
+              Save up to 30% on selected essentials. Your next upgrade is closer
+              than you think.
+            </p>
+            <a href="#products" class="btn btn-light">Shop the deals ↗</a>
+          </div>
+          <div class="deal-side">
+            <div class="deal-bubble">
+              UP TO<br /><strong>30%</strong><br />OFF
+            </div>
+            <div class="countdown-label">THE OFFER ENDS IN</div>
+            <div class="countdown" id="countdown">
+              <div><strong id="days">00</strong><small>DAYS</small></div>
+              <b>:</b>
+              <div><strong id="hours">00</strong><small>HOURS</small></div>
+              <b>:</b>
+              <div><strong id="minutes">00</strong><small>MIN</small></div>
+              <b>:</b>
+              <div><strong id="seconds">00</strong><small>SEC</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-art">
+            <div class="about-art-inner">
+              <span>✳</span
+              ><strong>MAKE<br />ROOM FOR<br /><em>BETTER.</em></strong
+              ><small>NEXORA / EST. 2024</small>
+            </div>
+            <div class="about-stamp">TECH<br />WITH<br />PURPOSE</div>
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">A BETTER WAY TO TECH</span>
+            <h2>We believe great tech should feel <em>effortless.</em></h2>
+            <p>
+              NEXORA is built for curious minds and everyday innovators. We
+              bring together reliable devices, useful accessories and standout
+              design so you can spend less time searching and more time doing
+              what you love.
+            </p>
+            <p>
+              From your first laptop to your next gaming setup, we're here to
+              make every upgrade feel right.
+            </p>
+            <div class="stats">
+              <div><strong>5K+</strong><span>Happy customers</span></div>
+              <div><strong>300+</strong><span>Products</span></div>
+              <div><strong>24/7</strong><span>Support mindset</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad reviews-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">GOOD WORDS, GREAT PEOPLE</span>
+              <h2>Don't just take <em>our word.</em></h2>
+            </div>
+            <span class="section-index">02 — REVIEWS</span>
+          </div>
+          <div class="review-grid">
+            <article class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>
+                “The whole experience was smooth. My laptop arrived quickly and
+                exactly as described. Definitely shopping here again.”
+              </p>
+              <div class="review-person">
+                <span class="person-avatar">LM</span>
+                <div>
+                  <strong>Layla M.</strong><small>Verified customer</small>
+                </div>
+              </div>
+            </article>
+            <article class="review-card review-featured">
+              <div class="stars">★★★★★</div>
+              <p>
+                “Finally, a tech store that makes choosing easy. Great prices,
+                helpful support and a really clean website.”
+              </p>
+              <div class="review-person">
+                <span class="person-avatar">RK</span>
+                <div>
+                  <strong>Rami K.</strong><small>Verified customer</small>
+                </div>
+              </div>
+            </article>
+            <article class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>
+                “Bought my new headphones here and I love them. The details and
+                recommendations made all the difference.”
+              </p>
+              <div class="review-person">
+                <span class="person-avatar">SN</span>
+                <div>
+                  <strong>Sarah N.</strong><small>Verified customer</small>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-pad" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <span class="eyebrow">LET'S TALK TECH</span>
+            <h2>Questions? We're<br /><em>all ears.</em></h2>
+            <p>
+              Need a recommendation or have a question about an order? Send us a
+              message.
+            </p>
+            <div class="contact-detail">
+              <span>✉</span>
+              <div>
+                <small>EMAIL US</small><strong>hello@nexora.store</strong>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span>◷</span>
+              <div>
+                <small>SUPPORT HOURS</small
+                ><strong>Every day, 9 AM – 9 PM</strong>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <h3>Drop us a line<span>.</span></h3>
+            <label
+              >Your name<input
+                id="contactName"
+                type="text"
+                placeholder="Your full name"
+                required /></label
+            ><label
+              >Email address<input
+                id="contactEmail"
+                type="email"
+                placeholder="you@example.com"
+                required /></label
+            ><label
+              >Your message<textarea
+                id="contactMessage"
+                rows="4"
+                placeholder="How can we help?"
+                required
+              ></textarea></label
+            ><button class="btn btn-primary" type="submit">
+              Send message ↗
+            </button>
+            <p
+              class="form-message"
+              id="contactMessageStatus"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="newsletter-section">
+        <div class="container newsletter-inner">
+          <div>
+            <span class="eyebrow">THE GOOD STUFF, OCCASIONALLY</span>
+            <h2>Stay in the <em>loop.</em></h2>
+            <p>New drops, special offers and a little inspiration. No noise.</p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form">
+            <label class="sr-only" for="newsletterEmail">Email address</label
+            ><input
+              id="newsletterEmail"
+              type="email"
+              placeholder="Your email address"
+              required
+            /><button type="submit">Subscribe ↗</button>
+            <p id="newsletterStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#home"
+            ><span class="brand-mark">N</span
+            ><span
+              >NEXORA<span class="brand-dot">.</span
+              ><small>TECH FOR TOMORROW</small></span
+            ></a
+          >
+          <p>Thoughtful technology for the way you live, work and play.</p>
+        </div>
+        <div>
+          <h4>EXPLORE</h4>
+          <a href="#home">Home</a><a href="#products">Products</a
+          ><a href="#deals">Deals</a><a href="#about">About us</a>
+        </div>
+        <div>
+          <h4>SHOP BY</h4>
+          <a href="#products">Laptops</a><a href="#products">Phones</a
+          ><a href="#products">Accessories</a><a href="#products">Gaming</a>
+        </div>
+        <div>
+          <h4>FOLLOW ALONG</h4>
+          <a href="#contact">Instagram ↗</a><a href="#contact">Facebook ↗</a
+          ><a href="#contact">TikTok ↗</a><a href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 NEXORA. All rights reserved.</span
+        ><span>MADE FOR WHAT'S NEXT ✳</span>
+      </div>
+    </footer>
+
+    <div class="overlay" id="modalOverlay"></div>
+    <section
+      class="modal auth-modal"
+      id="authModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="authTitle"
+    >
+      <button class="modal-close" data-close="authModal" aria-label="Close">
+        ×</button
+      ><span class="eyebrow">WELCOME TO NEXORA</span>
+      <h2 id="authTitle">Good to have you <em>here.</em></h2>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth="login">Log in</button
+        ><button class="auth-tab" data-auth="signup">Create account</button>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label
+          >Email address<input
+            id="loginEmail"
+            type="email"
+            placeholder="admin@gmail.com"
+            required /></label
+        ><label
+          >Password<input
+            id="loginPassword"
+            type="password"
+            placeholder="Enter your password"
+            required
+        /></label>
+        <p class="form-message" id="loginError" aria-live="polite"></p>
+        <button class="btn btn-primary full-btn" type="submit">Log in ↗</button
+        ><small class="demo-hint">Demo: admin@gmail.com / 123456</small>
+      </form>
+      <form id="signupForm" class="auth-form hidden">
+        <label
+          >Full name<input
+            id="signupName"
+            type="text"
+            placeholder="Your name"
+            required /></label
+        ><label
+          >Email address<input
+            id="signupEmail"
+            type="email"
+            placeholder="you@example.com"
+            required /></label
+        ><label
+          >Password<input
+            id="signupPassword"
+            type="password"
+            placeholder="At least 6 characters"
+            required
+        /></label>
+        <p class="form-message" id="signupError" aria-live="polite"></p>
+        <button class="btn btn-primary full-btn" type="submit">
+          Create account ↗
+        </button>
+      </form>
+    </section>
+
+    <section
+      class="modal product-modal"
+      id="productModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="detailName"
+    >
+      <button class="modal-close" data-close="productModal" aria-label="Close">
+        ×
+      </button>
+      <div id="productDetail"></div>
+    </section>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">YOUR SELECTION</span>
+          <h2>Your bag <span id="drawerCount">(0)</span></h2>
+        </div>
+        <button class="modal-close" id="cartClose" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Subtotal</span><strong id="cartTotal">$0.00</strong>
+        </div>
+        <p>Shipping and taxes calculated at checkout.</p>
+        <button class="btn btn-primary full-btn" id="checkoutBtn">
+          Continue to checkout ↗</button
+        ><button class="clear-cart" id="clearCartBtn">Clear bag</button>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
